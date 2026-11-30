@@ -31,29 +31,48 @@ def is_azure_openai_configured() -> bool:
     return cfg.get("provider") == "azure_openai" and is_llm_configured()
 
 
+def _is_reasoning_model(model_name: str) -> bool:
+    m = model_name.strip().lower()
+    return (
+        m.startswith(("gpt-5", "gpt-6", "o1", "o3", "o4"))
+        or "astra" in m
+        or "reasoning" in m
+    )
+
+
 def _create_llm() -> tuple[BaseChatModel, str, str]:
     cfg = get_llm_config(mask_secrets=False)
     provider = cfg["provider"]
     model_name = get_active_model_name(cfg)
 
     if provider == "openai":
-        llm = ChatOpenAI(
-            api_key=cfg["openaiApiKey"],
-            model=model_name,
-            temperature=0.1,
-            timeout=60.0,
-        )
+        kwargs: dict[str, Any] = {
+            "api_key": cfg["openaiApiKey"],
+            "model": model_name,
+            "timeout": 60.0,
+        }
+        if _is_reasoning_model(model_name):
+            kwargs["use_responses_api"] = True
+            kwargs["reasoning"] = {"effort": "low", "summary": "auto"}
+        else:
+            kwargs["temperature"] = 0.1
+        llm = ChatOpenAI(**kwargs)
         return llm, provider, model_name
 
     if provider == "azure_openai":
-        llm = AzureChatOpenAI(
-            azure_endpoint=cfg["azureEndpoint"],
-            api_key=cfg["azureApiKey"],
-            azure_deployment=cfg["azureDeployment"],
-            api_version=cfg["azureApiVersion"],
-            temperature=0.1,
-            timeout=60.0,
-        )
+        kwargs = {
+            "azure_endpoint": cfg["azureEndpoint"],
+            "api_key": cfg["azureApiKey"],
+            "azure_deployment": cfg["azureDeployment"],
+            "api_version": cfg["azureApiVersion"],
+            "timeout": 60.0,
+        }
+        if _is_reasoning_model(model_name):
+            kwargs["use_responses_api"] = True
+            kwargs["reasoning"] = {"effort": "low", "summary": "auto"}
+        else:
+            kwargs["temperature"] = 0.1
+        llm = AzureChatOpenAI(**kwargs)
         return llm, provider, model_name
 
     if provider == "ollama":
@@ -247,12 +266,32 @@ def _extract_chunk_text(content: Any) -> str:
     if isinstance(content, list):
         parts: list[str] = []
         for block in content:
-            if isinstance(block, dict) and block.get("type") == "text":
+            if isinstance(block, dict) and block.get("type") in ("text", "output_text"):
                 parts.append(str(block.get("text") or ""))
             elif isinstance(block, str):
                 parts.append(block)
         return "".join(parts)
     return ""
+
+
+def _extract_chunk_reasoning(msg_chunk: AIMessageChunk) -> str:
+    parts: list[str] = []
+    if isinstance(getattr(msg_chunk, "additional_kwargs", None), dict):
+        rc = msg_chunk.additional_kwargs.get("reasoning_content")
+        if rc:
+            parts.append(str(rc))
+    if isinstance(msg_chunk.content, list):
+        for block in msg_chunk.content:
+            if not isinstance(block, dict):
+                continue
+            btype = block.get("type")
+            if btype == "reasoning":
+                for s in block.get("summary") or []:
+                    if isinstance(s, dict) and s.get("text"):
+                        parts.append(str(s["text"]))
+            elif btype in ("reasoning_text", "summary_text") and block.get("text"):
+                parts.append(str(block["text"]))
+    return "".join(parts)
 
 
 def stream_neo_agent(
@@ -302,11 +341,7 @@ def stream_neo_agent(
             if metadata.get("langgraph_node") != "agent":
                 continue
 
-            reasoning_piece = ""
-            if isinstance(getattr(msg_chunk, "additional_kwargs", None), dict):
-                reasoning_piece = str(
-                    msg_chunk.additional_kwargs.get("reasoning_content") or ""
-                )
+            reasoning_piece = _extract_chunk_reasoning(msg_chunk)
             if reasoning_piece:
                 yield {"type": "reasoning_token", "text": reasoning_piece}
 

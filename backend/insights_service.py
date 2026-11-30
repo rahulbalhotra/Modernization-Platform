@@ -9,7 +9,7 @@ from typing import Any
 
 from langchain_core.messages import HumanMessage, SystemMessage
 
-from backend.agent.neo_graph import _create_llm
+from backend.agent.neo_graph import _create_llm, _extract_chunk_text
 from backend.llm_config import get_active_model_name, get_llm_config, is_llm_configured
 from backend.neo4j_client import fetch_graph_data
 from backend.observability import record_trace
@@ -462,7 +462,7 @@ def generate_insights(node_id: str | None = None) -> dict[str, Any]:
                     HumanMessage(content=user_prompt),
                 ]
             )
-            raw_content = (
+            raw_content = _extract_chunk_text(response.content) or (
                 response.content
                 if isinstance(response.content, str)
                 else json.dumps(response.content)
