@@ -1,0 +1,26 @@
+Dependency_ID,fromAppId,toAppId,interfaceType,integrationPattern,protocol,criticality,dataClassification,description,active
+DEP-001,APP-COM-004,APP-ERP-001,REST API,Synchronous,HTTPS,Critical,Confidential,Customer orders are submitted to ERP,TRUE
+DEP-002,APP-COM-004,APP-PRC-011,REST API,Synchronous,HTTPS,Critical,Confidential,Order portal requests customer pricing,TRUE
+DEP-003,APP-CRM-002,APP-PRC-011,REST API,Synchronous,HTTPS,High,Confidential,CRM retrieves negotiated pricing,TRUE
+DEP-004,APP-CRM-002,APP-ERP-001,Batch File,Asynchronous,SFTP,High,Confidential,Confirmed customers are synced to ERP,TRUE
+DEP-005,APP-ERP-001,APP-WMS-012,Message Queue,Asynchronous,AMQP,Critical,Internal,ERP publishes warehouse fulfillment orders,TRUE
+DEP-006,APP-WMS-012,APP-COM-004,REST API,Synchronous,HTTPS,High,Internal,Warehouse platform provides shipment status,TRUE
+DEP-007,APP-ERP-001,APP-PRC-013,REST API,Hybrid,HTTPS,High,Confidential,ERP exchanges purchase order data,TRUE
+DEP-008,APP-SRM-008,APP-PRC-013,REST API,Synchronous,HTTPS,High,Confidential,Supplier risk status is shared with procurement,TRUE
+DEP-009,APP-FPA-009,APP-ERP-001,Batch File,Asynchronous,SFTP,High,Confidential,Planning platform imports financial actuals,TRUE
+DEP-010,APP-DATA-010,APP-ERP-001,Database Extract,Asynchronous,JDBC,High,Confidential,Lakehouse ingests financial and operational data,TRUE
+DEP-011,APP-DATA-010,APP-CRM-002,API Extract,Asynchronous,HTTPS,High,Confidential,Lakehouse ingests customer and sales data,TRUE
+DEP-012,APP-RRG-018,APP-DATA-010,SQL Query,Synchronous,JDBC,Critical,Restricted,Regulatory reporting gathers aggregated data,TRUE
+DEP-013,APP-HCM-003,APP-COL-005,REST API,Asynchronous,HTTPS,Medium,Personal,Employee profile and org hierarchy sync,TRUE
+DEP-014,APP-ITSM-007,APP-OBS-015,Webhook,Event-driven,HTTPS,High,Internal,Observability alerts create ITSM incidents,TRUE
+DEP-015,APP-OBS-015,APP-DATA-010,Streaming,Event-driven,Kafka,Medium,Internal,Operational telemetry is streamed to lakehouse,TRUE
+DEP-016,APP-FSM-014,APP-EAM-016,REST API,Offline Sync,HTTPS,Critical,Internal,Field work orders inspection sync,TRUE
+DEP-017,APP-EAM-016,APP-ERP-001,Batch File,Asynchronous,SFTP,High,Confidential,Maintenance costs inventory settlement,TRUE
+DEP-018,APP-RPA-019,APP-ITSM-007,REST API,Synchronous,HTTPS,Medium,Internal,Automation platform resolves routine tickets,TRUE
+DEP-019,APP-ESG-017,APP-CRM-002,REST API,Synchronous,HTTPS,Medium,Confidential,Signed customer agreements synced to CRM,TRUE
+DEP-020,APP-XM-020,APP-CRM-002,REST API,Asynchronous,HTTPS,Medium,Confidential,Customer feedback scores synced to CRM,TRUE
+DEP-021,APP-DEV-006,APP-ITSM-007,REST API,Event-driven,HTTPS,High,Internal,Deployment pipelines create change requests,TRUE
+DEP-022,APP-DEV-006,APP-OBS-015,Webhook,Event-driven,HTTPS,Medium,Internal,Deployment events are sent to observability,TRUE
+DEP-023,APP-RPA-019,APP-ERP-001,User Interface Automation,Synchronous,RDP,High,Confidential,Unattended bots execute ERP transactions,TRUE
+DEP-024,APP-RRG-018,APP-ERP-001,Batch File,Asynchronous,SFTP,Critical,Restricted,Regulatory gateway receives statutory extracts,TRUE
+DEP-025,APP-PRC-013,APP-SRM-008,REST API,Synchronous,HTTPS,High,Confidential,Procurement platform requests supplier risk check,TRUE

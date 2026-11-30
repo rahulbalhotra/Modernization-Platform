@@ -1,0 +1,29 @@
+Application_ID,Application_Name,Relationship,Capability_ID,Capability_Name,Parent_Capability_ID,Parent_Capability_Name,Capability_Level,Is_Primary,Status
+APP-ERP-001,SAP S/4HANA Enterprise Core,SUPPORTS,CAP-FINANCIAL-ACCOUNTING,Financial Accounting,DOM-FINANCE,Finance,2,TRUE,Active
+APP-ERP-001,SAP S/4HANA Enterprise Core,SUPPORTS,CAP-CONTROLLING,Controlling,DOM-FINANCE,Finance,2,FALSE,Active
+APP-ERP-001,SAP S/4HANA Enterprise Core,SUPPORTS,CAP-PROCUREMENT,Procurement,DOM-PROCUREMENT-AND-SUPPLIER-MANAGEMENT,Procurement and Supplier Management,2,FALSE,Active
+APP-ERP-001,SAP S/4HANA Enterprise Core,SUPPORTS,CAP-INVENTORY-MANAGEMENT,Inventory Management,DOM-SUPPLY-CHAIN-AND-LOGISTICS,Supply Chain and Logistics,2,FALSE,Active
+APP-ERP-001,SAP S/4HANA Enterprise Core,SUPPORTS,CAP-ORDER-MANAGEMENT,Order Management,DOM-COMMERCE-AND-ORDER-MANAGEMENT,Commerce and Order Management,2,FALSE,Active
+APP-CRM-002,Salesforce Customer 360,SUPPORTS,CAP-LEAD-MANAGEMENT,Lead Management,DOM-SALES-AND-CUSTOMER-MANAGEMENT,Sales and Customer Management,2,TRUE,Active
+APP-CRM-002,Salesforce Customer 360,SUPPORTS,CAP-OPPORTUNITY-MANAGEMENT,Opportunity Management,DOM-SALES-AND-CUSTOMER-MANAGEMENT,Sales and Customer Management,2,FALSE,Active
+APP-CRM-002,Salesforce Customer 360,SUPPORTS,CAP-ACCOUNT-MANAGEMENT,Account Management,DOM-SALES-AND-CUSTOMER-MANAGEMENT,Sales and Customer Management,2,FALSE,Active
+APP-CRM-002,Salesforce Customer 360,SUPPORTS,CAP-SALES-FORECASTING,Sales Forecasting,DOM-SALES-AND-CUSTOMER-MANAGEMENT,Sales and Customer Management,2,FALSE,Active
+APP-CRM-002,Salesforce Customer 360,SUPPORTS,CAP-CUSTOMER-SERVICE,Customer Service,DOM-SALES-AND-CUSTOMER-MANAGEMENT,Sales and Customer Management,2,FALSE,Active
+APP-HCM-003,Oracle HCM Cloud,SUPPORTS,CAP-CORE-HR,Core HR,DOM-HUMAN-RESOURCES,Human Resources,2,TRUE,Active
+APP-HCM-003,Oracle HCM Cloud,SUPPORTS,CAP-PAYROLL,Payroll,DOM-HUMAN-RESOURCES,Human Resources,2,FALSE,Active
+APP-HCM-003,Oracle HCM Cloud,SUPPORTS,CAP-TALENT-MANAGEMENT,Talent Management,DOM-HUMAN-RESOURCES,Human Resources,2,FALSE,Active
+APP-HCM-003,Oracle HCM Cloud,SUPPORTS,CAP-WORKFORCE-PLANNING,Workforce Planning,DOM-HUMAN-RESOURCES,Human Resources,2,FALSE,Active
+APP-HCM-003,Oracle HCM Cloud,SUPPORTS,CAP-EMPLOYEE-SELF-SERVICE,Employee Self-Service,DOM-HUMAN-RESOURCES,Human Resources,2,FALSE,Active
+APP-COM-004,Customer Order Portal,SUPPORTS,CAP-DIGITAL-COMMERCE,Digital Commerce,DOM-COMMERCE-AND-ORDER-MANAGEMENT,Commerce and Order Management,2,TRUE,Active
+APP-COM-004,Customer Order Portal,SUPPORTS,CAP-PRODUCT-CATALOG,Product Catalog,DOM-COMMERCE-AND-ORDER-MANAGEMENT,Commerce and Order Management,2,FALSE,Active
+APP-COM-004,Customer Order Portal,SUPPORTS,CAP-ORDER-CAPTURE,Order Capture,DOM-COMMERCE-AND-ORDER-MANAGEMENT,Commerce and Order Management,2,FALSE,Active
+APP-COM-004,Customer Order Portal,SUPPORTS,CAP-ORDER-TRACKING,Order Tracking,DOM-COMMERCE-AND-ORDER-MANAGEMENT,Commerce and Order Management,2,FALSE,Active
+APP-COM-004,Customer Order Portal,SUPPORTS,CAP-CUSTOMER-SELF-SERVICE,Customer Self-Service,DOM-COMMERCE-AND-ORDER-MANAGEMENT,Commerce and Order Management,2,FALSE,Active
+APP-COL-005,Microsoft 365 Collaboration Suite,SUPPORTS,CAP-EMAIL-AND-CALENDARING,Email and Calendaring,DOM-COLLABORATION-AND-PRODUCTIVITY,Collaboration and Productivity,2,TRUE,Active
+APP-COL-005,Microsoft 365 Collaboration Suite,SUPPORTS,CAP-DOCUMENT-COLLABORATION,Document Collaboration,DOM-COLLABORATION-AND-PRODUCTIVITY,Collaboration and Productivity,2,FALSE,Active
+APP-COL-005,Microsoft 365 Collaboration Suite,SUPPORTS,CAP-ENTERPRISE-COMMUNICATION,Enterprise Communication,DOM-COLLABORATION-AND-PRODUCTIVITY,Collaboration and Productivity,2,FALSE,Active
+APP-COL-005,Microsoft 365 Collaboration Suite,SUPPORTS,CAP-KNOWLEDGE-SHARING,Knowledge Sharing,DOM-COLLABORATION-AND-PRODUCTIVITY,Collaboration and Productivity,2,FALSE,Active
+APP-DEV-006,Azure DevOps Engineering Platform,SUPPORTS,CAP-SOURCE-CONTROL,Source Control,DOM-TECHNOLOGY-AND-ENGINEERING,Technology and Engineering,2,TRUE,Active
+APP-DEV-006,Azure DevOps Engineering Platform,SUPPORTS,CAP-WORK-MANAGEMENT,Work Management,DOM-TECHNOLOGY-AND-ENGINEERING,Technology and Engineering,2,FALSE,Active
+APP-DEV-006,Azure DevOps Engineering Platform,SUPPORTS,CAP-CI-CD,CI/CD,DOM-TECHNOLOGY-AND-ENGINEERING,Technology and Engineering,2,FALSE,Active
+APP-DEV-006,Azure DevOps Engineering Platform,SUPPORTS,CAP-TEST-MANAGEMENT,Test Management,DOM-TECHNOLOGY-AND-ENGINEERING,Technology and Engineering,2,FALSE,Active

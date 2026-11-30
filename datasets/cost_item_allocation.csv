@@ -1,0 +1,32 @@
+Allocation_ID,CostItem_ID,CostItem_Type,CostItem_Name,App_ID,Allocation_Percent,Allocated_Annual_Cost,Total_Annual_Cost,Currency,Cost_Period,Allocation_Basis,Shared_Cost,Effective_From,Effective_To
+ALLOC-001,LIC-001,License,SAP S/4HANA Enterprise Core,APP-ERP-001,100,1512000,1512000,USD,Annual,Direct assignment,FALSE,01-01-2026,31-12-2026
+ALLOC-002,LIC-002,License,Salesforce Customer 360,APP-CRM-002,100,1275000,1275000,USD,Annual,Direct assignment,FALSE,01-01-2026,31-12-2026
+ALLOC-003,LIC-003,License,Oracle HCM Cloud,APP-HCM-003,100,1092000,1092000,USD,Annual,Direct assignment,FALSE,01-01-2026,31-12-2026
+ALLOC-004,LIC-004,License,Customer Order Portal,APP-COM-004,100,216000,216000,USD,Annual,Direct assignment,FALSE,01-01-2026,31-12-2026
+ALLOC-005,LIC-005,License,Microsoft 365 Collaboration Suite,APP-COL-005,100,1560000,1560000,USD,Annual,Direct assignment,FALSE,01-01-2026,31-12-2026
+ALLOC-006,LIC-006,License,Azure DevOps Engineering Platform,APP-DEV-006,100,345600,345600,USD,Annual,Direct assignment,FALSE,01-01-2026,31-12-2026
+ALLOC-007,LIC-007,License,ServiceNow IT Service Management,APP-ITSM-007,100,810000,810000,USD,Annual,Direct assignment,FALSE,01-01-2026,31-12-2026
+ALLOC-008,LIC-008,License,Supplier Risk Hub,APP-SRM-008,100,72000,72000,USD,Annual,Direct assignment,FALSE,01-01-2026,31-12-2026
+ALLOC-009,LIC-009,License,Workday Adaptive Planning,APP-FPA-009,100,384000,384000,USD,Annual,Direct assignment,FALSE,01-01-2026,31-12-2026
+ALLOC-010,LIC-010,License,Databricks Lakehouse Platform,APP-DATA-010,100,798000,798000,USD,Annual,Direct assignment,FALSE,01-01-2026,31-12-2026
+ALLOC-011,LIC-011,License,Enterprise Pricing Engine,APP-PRC-011,100,168000,168000,USD,Annual,Direct assignment,FALSE,01-01-2026,31-12-2026
+ALLOC-012,LIC-012,License,Manhattan Warehouse Management,APP-WMS-012,100,938400,938400,USD,Annual,Direct assignment,FALSE,01-01-2026,31-12-2026
+ALLOC-013,LIC-013,License,Coupa Spend Management,APP-PRC-013,100,594000,594000,USD,Annual,Direct assignment,FALSE,01-01-2026,31-12-2026
+ALLOC-014,LIC-014,License,Field Service Mobility,APP-FSM-014,100,375000,375000,USD,Annual,Direct assignment,FALSE,01-01-2026,31-12-2026
+ALLOC-015,LIC-015,License,Splunk Enterprise Observability,APP-OBS-015,100,720000,720000,USD,Annual,Direct assignment,FALSE,01-01-2026,31-12-2026
+ALLOC-016,LIC-016,License,IBM Maximo Asset Management,APP-EAM-016,100,775200,775200,USD,Annual,Direct assignment,FALSE,01-01-2026,31-12-2026
+ALLOC-017,LIC-017,License,DocuSign Agreement Cloud,APP-ESG-017,100,270000,270000,USD,Annual,Direct assignment,FALSE,01-01-2026,31-12-2026
+ALLOC-018,LIC-018,License,Regulatory Reporting Gateway,APP-RRG-018,100,84000,84000,USD,Annual,Direct assignment,FALSE,01-01-2026,31-12-2026
+ALLOC-019,LIC-019,License,UiPath Automation Platform,APP-RPA-019,100,459000,459000,USD,Annual,Direct assignment,FALSE,01-01-2026,31-12-2026
+ALLOC-020,LIC-020,License,Qualtrics Experience Management,APP-XM-020,100,277200,277200,USD,Annual,Direct assignment,FALSE,01-01-2026,31-12-2026
+ALLOC-021,COST-SH-001,Cloud Infrastructure,Cloud Landing Zone,APP-COM-004,20,120000,600000,USD,Annual,Measured cloud consumption,TRUE,01-01-2026,31-12-2026
+ALLOC-022,COST-SH-001,Cloud Infrastructure,Cloud Landing Zone,APP-DATA-010,30,180000,600000,USD,Annual,Measured cloud consumption,TRUE,01-01-2026,31-12-2026
+ALLOC-023,COST-SH-001,Cloud Infrastructure,Cloud Landing Zone,APP-PRC-011,15,90000,600000,USD,Annual,Measured cloud consumption,TRUE,01-01-2026,31-12-2026
+ALLOC-024,COST-SH-001,Cloud Infrastructure,Cloud Landing Zone,APP-FSM-014,15,90000,600000,USD,Annual,Measured cloud consumption,TRUE,01-01-2026,31-12-2026
+ALLOC-025,COST-SH-001,Cloud Infrastructure,Cloud Landing Zone,APP-RRG-018,20,120000,600000,USD,Annual,Measured cloud consumption,TRUE,01-01-2026,31-12-2026
+ALLOC-026,COST-SH-002,Middleware,Enterprise Integration Platform,APP-ERP-001,25,120000,480000,USD,Annual,Integration transaction volume,TRUE,01-01-2026,31-12-2026
+ALLOC-027,COST-SH-002,Middleware,Enterprise Integration Platform,APP-CRM-002,15,72000,480000,USD,Annual,Integration transaction volume,TRUE,01-01-2026,31-12-2026
+ALLOC-028,COST-SH-002,Middleware,Enterprise Integration Platform,APP-COM-004,15,72000,480000,USD,Annual,Integration transaction volume,TRUE,01-01-2026,31-12-2026
+ALLOC-029,COST-SH-002,Middleware,Enterprise Integration Platform,APP-WMS-012,15,72000,480000,USD,Annual,Integration transaction volume,TRUE,01-01-2026,31-12-2026
+ALLOC-030,COST-SH-002,Middleware,Enterprise Integration Platform,APP-PRC-013,10,48000,480000,USD,Annual,Integration transaction volume,TRUE,01-01-2026,31-12-2026
+ALLOC-031,COST-SH-002,Middleware,Enterprise Integration Platform,APP-RRG-018,20,96000,480000,USD,Annual,Integration transaction volume,TRUE,01-01-2026,31-12-2026

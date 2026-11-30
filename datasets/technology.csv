@@ -1,0 +1,35 @@
+Mapping_ID,App_ID,Technology_ID,Technology_Name,Category,Version,Vendor,Lifecycle_Status,End_of_Support_Date,Environment,Usage_Type,Is_Primary
+AT-001,APP-ERP-001,TECH-001,SAP S/4HANA,Enterprise Application,2022,SAP,Mainstream Support,31-12-2027,Production,Core Platform,TRUE
+AT-002,APP-ERP-001,TECH-002,SAP HANA,Database,2.0 SPS07,SAP,Mainstream Support,30-04-2028,Production,Database,TRUE
+AT-003,APP-CRM-002,TECH-003,Salesforce Sales Cloud,SaaS Platform,Spring 2026,Salesforce,Supported,,Production,Core Platform,TRUE
+AT-004,APP-HCM-003,TECH-004,Oracle Fusion Cloud HCM,SaaS Platform,26B,Oracle,Supported,,Production,Core Platform,TRUE
+AT-005,APP-COM-004,TECH-005,Microsoft .NET,Application Framework,8,Microsoft,Long-Term Support,10-11-2026,Production,Backend,TRUE
+AT-006,APP-COM-004,TECH-006,React,Frontend Framework,18.3,Meta,Supported,,Production,Frontend,TRUE
+AT-007,APP-COM-004,TECH-007,Azure App Service,Cloud Platform,Current,Microsoft,Supported,,Production,Hosting,TRUE
+AT-008,APP-COL-005,TECH-008,Microsoft 365,SaaS Platform,Current,Microsoft,Supported,,Production,Core Platform,TRUE
+AT-009,APP-DEV-006,TECH-009,Azure DevOps Services,Engineering Platform,Current,Microsoft,Supported,,Production,Core Platform,TRUE
+AT-010,APP-ITSM-007,TECH-010,ServiceNow Platform,SaaS Platform,Washington DC,ServiceNow,Supported,,Production,Core Platform,TRUE
+AT-011,APP-SRM-008,TECH-011,Java,Programming Language,17,Oracle,Long-Term Support,30-09-2029,Production,Backend,TRUE
+AT-012,APP-SRM-008,TECH-012,Spring Boot,Application Framework,3.2,VMware,Supported,31-12-2025,Production,Backend,TRUE
+AT-013,APP-SRM-008,TECH-013,PostgreSQL,Database,15,PostgreSQL Global Development Group,Supported,11-11-2027,Production,Database,TRUE
+AT-014,APP-FPA-009,TECH-014,Workday Adaptive Planning,SaaS Platform,Current,Workday,Supported,,Production,Core Platform,TRUE
+AT-015,APP-DATA-010,TECH-015,Azure Databricks,Data and AI Platform,Current,Databricks,Supported,,Production,Core Platform,TRUE
+AT-016,APP-DATA-010,TECH-016,Apache Spark,Data Processing Framework,3.5,Apache Software Foundation,Supported,,Production,Processing Engine,TRUE
+AT-017,APP-DATA-010,TECH-017,Delta Lake,Data Storage Framework,3.2,Linux Foundation,Supported,,Production,Storage Layer,TRUE
+AT-018,APP-PRC-011,TECH-018,Python,Programming Language,3.11,Python Software Foundation,Security Support,24-10-2027,Production,Backend,TRUE
+AT-019,APP-PRC-011,TECH-019,FastAPI,Application Framework,0.115,Open Source,Supported,,Production,API Framework,TRUE
+AT-020,APP-PRC-011,TECH-020,Redis,In-Memory Database,7.2,Redis,Supported,,Production,Caching,FALSE
+AT-021,APP-WMS-012,TECH-021,Manhattan Active Warehouse Management,SaaS Platform,Current,Manhattan Associates,Supported,,Production,Core Platform,TRUE
+AT-022,APP-PRC-013,TECH-022,Coupa Business Spend Management,SaaS Platform,Current,Coupa,Supported,,Production,Core Platform,TRUE
+AT-023,APP-FSM-014,TECH-023,Flutter,Mobile Framework,3.24,Google,Supported,,Production,Mobile Client,TRUE
+AT-024,APP-FSM-014,TECH-024,Microsoft .NET,Application Framework,8,Microsoft,Long-Term Support,10-11-2026,Production,Backend,TRUE
+AT-025,APP-FSM-014,TECH-025,SQLite,Embedded Database,3.46,SQLite Consortium,Supported,,Production,Offline Storage,FALSE
+AT-026,APP-OBS-015,TECH-026,Splunk Enterprise,Observability Platform,9.3,Splunk,Supported,,Production,Core Platform,TRUE
+AT-027,APP-EAM-016,TECH-027,IBM Maximo Application Suite,Enterprise Application,9,IBM,Supported,,Production,Core Platform,TRUE
+AT-028,APP-EAM-016,TECH-028,Red Hat OpenShift,Container Platform,4.16,Red Hat,Full Support,27-06-2027,Production,Hosting,TRUE
+AT-029,APP-ESG-017,TECH-029,DocuSign Agreement Cloud,SaaS Platform,Current,DocuSign,Supported,,Production,Core Platform,TRUE
+AT-030,APP-RRG-018,TECH-030,Java,Programming Language,11,Oracle,Extended Support,31-01-2032,Production,Backend,TRUE
+AT-031,APP-RRG-018,TECH-031,Spring Boot,Application Framework,2.7,VMware,Out of Support,24-11-2023,Production,Backend,TRUE
+AT-032,APP-RRG-018,TECH-032,Oracle Database,Database,19c,Oracle,Long-Term Support,31-12-2032,Production,Database,TRUE
+AT-033,APP-RPA-019,TECH-033,UiPath Automation Suite,Automation Platform,2024.1,UiPath,Long-Term Support,31-10-2027,Production,Core Platform,TRUE
+AT-034,APP-XM-020,TECH-034,Qualtrics XM Platform,SaaS Platform,Current,Qualtrics,Supported,,Production,Core Platform,TRUE

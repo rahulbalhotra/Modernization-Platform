@@ -1,0 +1,13 @@
+.env
+.env.docker
+.venv/
+__pycache__/
+*.pyc
+backend/.llm_config.json
+backend/data/*.db
+observability/traces/*.json
+observability/traces/**/*.json
+observability/events.jsonl
+frontend/.next/
+frontend/node_modules/
+frontend/.env.local
